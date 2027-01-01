@@ -124,7 +124,7 @@ export async function sendESIMEmail(data: ESIMEmailData) {
         <div class="footer">
           <p>Thank you for choosing SIMRYO!</p>
           <p>Questions? Contact us at <a href="mailto:info@simryo.com">info@simryo.com</a></p>
-          <p>© 2024 SIMRYO. All rights reserved.</p>
+          <p>© 2027 SIMRYO. All rights reserved.</p>
         </div>
       </div>
     </body>
@@ -227,7 +227,7 @@ export async function sendOrderConfirmationEmail(userEmail: string, userName: st
         <div class="footer">
           <p>Thank you for choosing SIMRYO!</p>
           <p>Questions? Contact us at <a href="mailto:info@simryo.com">info@simryo.com</a></p>
-          <p>© 2024 SIMRYO. All rights reserved.</p>
+          <p>© 2027 SIMRYO. All rights reserved.</p>
         </div>
       </div>
     </body>
@@ -319,7 +319,7 @@ export async function sendPasswordResetEmail(data: PasswordResetEmailData) {
         <div class="footer">
           <p>Stay secure with SIMRYO!</p>
           <p>Questions? Contact us at <a href="mailto:info@simryo.com">info@simryo.com</a></p>
-          <p>© 2024 SIMRYO. All rights reserved.</p>
+          <p>© 2027 SIMRYO. All rights reserved.</p>
         </div>
       </div>
     </body>
